@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: kalid-football-live-stream
+    runtime: docker
+    plan: free
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: DB_PATH
+        value: /tmp/kalid_live.db
+      - key: MEDIA_DIR
+        value: /tmp/kalid_media
